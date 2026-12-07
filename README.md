@@ -94,3 +94,4 @@ npm run build
 
 See [SUPABASE_SETUP.md](./SUPABASE_SETUP.md) for configuring Supabase PostgreSQL, RLS, Realtime, Storage, and Vercel deployment.
 # Sports-club-auction
+# Sports-club-auction
